@@ -1,0 +1,43 @@
+HTML 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Recuerdos 🌿</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Nuestros Recuerdos 💚</h1>
+        <p>Un rincón especial con nuestras fotos favoritas</p>
+        <button id="btn-abrir-form" class="btn-principal">+ Agregar foto</button>
+    </header>
+
+    <!-- Formulario oculto para agregar fotos rápido desde la página -->
+    <section id="panel-agregar" class="panel-agregar oculto">
+        <h2>Sumar un nuevo recuerdo</h2>
+        <input type="text" id="input-titulo" placeholder="Escribí un título lindo...">
+        <input type="file" id="input-foto" accept="image/*">
+        <div class="botones-form">
+            <button id="btn-guardar-foto" class="btn-principal">Agregar al mural</button>
+            <button id="btn-cancelar-form" class="btn-secundario">Cancelar</button>
+        </div>
+    </section>
+
+    <!-- Contenedor donde aparecen las Polaroids -->
+    <main id="galeria" class="galeria"></main>
+
+    <!-- Ventana modal para ver la foto en grande -->
+    <div id="modal" class="modal oculto">
+        <div class="modal-contenido">
+            <button id="cerrar-modal" aria-label="Cerrar">✕</button>
+            <img id="modal-img" src="" alt="Recuerdo">
+            <input type="text" id="modal-titulo-input" placeholder="Editá el título...">
+            <p class="hint">Podés editar el título acá mismo ✨</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,11 +1,11 @@
 
 // Tus 5 fotos iniciales (asegurate de que los nombres coincidan con tu carpeta fotos/)
 const fotosBase = [
-    { id: 1, src: "fotos/foto1.jpg", titulo: "Nuestro primer recuerdo 💚" },
-    { id: 2, src: "fotos/foto2.jpg", titulo: "Un día inolvidable ✨" },
-    { id: 3, src: "fotos/foto3.jpg", titulo: "Con vos todo es mejor 🌿" },
-    { id: 4, src: "fotos/foto4.jpg", titulo: "Mi lugar favorito 😊" },
-    { id: 5, src: "fotos/foto5.jpg", titulo: "Por mil aventuras más 📸" }
+    { id: 1, src: "fotos/foto1.jpg.jpeg", titulo: "Nuestro primer recuerdo 💚" },
+    { id: 2, src: "fotos/foto2.jpg.jpeg", titulo: "Un día inolvidable ✨" },
+    { id: 3, src: "fotos/foto3.jpg.jpeg", titulo: "Con vos todo es mejor 🌿" },
+    { id: 4, src: "fotos/foto4.jpg.jpeg", titulo: "Mi lugar favorito 😊" },
+    { id: 5, src: "fotos/foto5.jpg.jpeg", titulo: "Por mil aventuras más 📸" }
 ];
 
 const CLAVE_STORAGE = "album_polaroid_recuerdos";

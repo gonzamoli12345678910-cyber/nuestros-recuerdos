@@ -1,4 +1,4 @@
-JavaScript
+
 // Tus 5 fotos iniciales (asegurate de que los nombres coincidan con tu carpeta fotos/)
 const fotosBase = [
     { id: 1, src: "fotos/foto1.jpg", titulo: "Nuestro primer recuerdo 💚" },

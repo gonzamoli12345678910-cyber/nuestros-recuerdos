@@ -1,0 +1,221 @@
+CSS
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    /* Fondo verde y verde claro en espiral */
+    background: repeating-conic-gradient(
+        from 0deg,
+        #d8f3dc 0deg 15deg,
+        #95d5b2 15deg 30deg
+    );
+    background-attachment: fixed;
+    color: #1b4332;
+    padding: 30px 15px 60px;
+}
+
+header {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    max-width: 600px;
+    margin: 0 auto 30px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(27, 67, 50, 0.15);
+    border: 2px solid #74c69d;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    margin-bottom: 18px;
+    color: #2d6a4f;
+}
+
+.btn-principal {
+    background-color: #2d6a4f;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-principal:hover {
+    background-color: #1b4332;
+    transform: scale(1.05);
+}
+
+.btn-secundario {
+    background-color: #d8f3dc;
+    color: #1b4332;
+    border: 1px solid #74c69d;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.panel-agregar {
+    background: white;
+    max-width: 450px;
+    margin: 0 auto 30px;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border: 2px solid #52b788;
+}
+
+.panel-agregar input[type="text"] {
+    padding: 10px 14px;
+    border: 1px solid #95d5b2;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.botones-form {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Estilo Polaroid con borde lindo */
+.polaroid {
+    background: #ffffff;
+    padding: 14px 14px 20px 14px;
+    width: 240px;
+    border-radius: 6px;
+    border: 2px solid #b7e4c7;
+    box-shadow: 0 10px 20px rgba(27, 67, 50, 0.22);
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Cinta decorativa arriba */
+.polaroid::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-2deg);
+    width: 75px;
+    height: 22px;
+    background: rgba(116, 198, 157, 0.65);
+    border-radius: 2px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.polaroid:hover {
+    transform: scale(1.06) rotate(0deg) !important;
+    box-shadow: 0 16px 30px rgba(27, 67, 50, 0.35);
+    z-index: 10;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 3px;
+    border: 1px solid #d8f3dc;
+    display: block;
+}
+
+.polaroid-titulo {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #1b4332;
+    word-wrap: break-word;
+}
+
+.oculto {
+    display: none !important;
+}
+
+/* Modal para ver y editar el título */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(12, 31, 23, 0.78);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 100;
+}
+
+.modal-contenido {
+    background: white;
+    padding: 18px 18px 25px;
+    border-radius: 12px;
+    max-width: 450px;
+    width: 100%;
+    position: relative;
+    text-align: center;
+    border: 3px solid #74c69d;
+}
+
+#cerrar-modal {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background: #2d6a4f;
+    color: white;
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#modal-img {
+    width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+#modal-titulo-input {
+    width: 100%;
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #1b4332;
+    padding: 8px;
+    border: 1px dashed #74c69d;
+    border-radius: 8px;
+    outline: none;
+}
+
+.hint {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    color: #52b788;
+}
